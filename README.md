@@ -8,21 +8,25 @@ A skill library for AI agents assisting vibe coders.
 
 ## What Is This?
 
-Vibe coding democratized software creation. Anyone with an idea can now ship an app. That's genuinely cool.
+I love vibe coding. I vibe code my vibe coding environment that vibe codes other vibe coding environments.
 
-But here's the thing: **the apprenticeship got skipped**.
+But sometimes I hit walls — AI being too agreeable, iteration spirals when debugging, forgetting the original architecture 40 prompts in. I wanted an agent that pushes back a little. Asks "wait, can you explain what this does?" before moving on. Remembers security exists.
 
-The years of painful lessons about state management, debugging discipline, security basics, deployment topology—all bypassed. Vibe coders have the *power to create* without the *wisdom to maintain*.
-
-This creates what researchers call "a new class of vulnerable software developers"—people who can build but cannot debug.
-
-**Crowd Control** is a set of skills that, when loaded into any skill-using agent, helps manage the *user's headspace* during vibe coding sessions. These aren't tutorials. They're cognitive guardrails.
+So I made these.
 
 ---
 
-## The Problem We're Solving
+Vibe coding democratized software creation. That's genuinely cool. But let's be real: **the apprenticeship got skipped**.
 
-After analyzing dozens of vibe coding post-mortems, inherited codebase horror stories, and academic research, we identified **7 root failure patterns**:
+The years of painful lessons about state management, debugging discipline, security basics, deployment topology — all bypassed. We have the *power to create* without the *wisdom to maintain*.
+
+**Crowd Control** is a set of skills that, when loaded into any skill-using agent, helps manage *your headspace* during vibe coding sessions. These aren't tutorials. They're cognitive guardrails.
+
+---
+
+## The Patterns
+
+After inheriting enough AI-generated codebases (and creating a few disasters myself), I kept seeing the same **7 failure modes**:
 
 | Pattern | What It Looks Like |
 |---------|--------------------|
@@ -34,7 +38,7 @@ After analyzing dozens of vibe coding post-mortems, inherited codebase horror st
 | **Security Oblivion** | API keys in frontend. Client-side auth. SQL injection. The classics. |
 | **Deployment Void** | "Works on my machine" is the entire mental model. |
 
-These aren't skill issues—they're *awareness* issues. The vibe coder doesn't know what they don't know.
+These aren't skill issues — they're *awareness* issues. We don't know what we don't know until we've shipped it broken three times.
 
 ---
 
@@ -65,7 +69,7 @@ These skills **are** about:
 - Forcing **awareness** of blind spots
 - Providing **scaffolding** for missing mental models
 
-The goal is harm reduction, not education. We're not going to turn a vibe coder into a senior engineer. We're going to stop them from shipping their Stripe keys to production.
+The goal is harm reduction, not education. I'm not going to become a senior engineer from using these. But I'm also not going to ship my Stripe keys to production.
 
 ---
 
@@ -85,27 +89,29 @@ Agents should apply these skills contextually—not as rigid checklists, but as 
 
 ---
 
-## The Research
+## Where This Came From
 
-This library is informed by:
-- Academic research on vibe coding practices (arxiv:2510.00328)
+I kept seeing these patterns in my own work, then found them everywhere:
+- Academic research on vibe coding practices ([arxiv:2510.00328](https://arxiv.org/abs/2510.00328))
 - Hacker News threads on inherited AI codebases
-- Developer post-mortems from vibe-coded startups
-- Real-world security audits of AI-generated applications
+- Post-mortems from vibe-coded startups
+- Security audits of AI-generated applications
 
-Key findings:
+Some numbers that made me take this seriously:
 - **10%** critical security failure rate in audited vibe-coded apps
 - **68%** of practitioners perceive AI code as "fast but flawed"
 - **36%** bypass testing entirely, relying only on "it runs"
 - **$1.5 trillion** projected technical debt from AI-generated code by 2027
 
+I'm not trying to scare anyone. I'm just saying... maybe let's not add to that number.
+
 ---
 
 ## Contributing
 
-Found a failure pattern we missed? Have a skill that saved a vibe coder from disaster? Open an issue or PR.
+Found a failure pattern I missed? Have a skill that saved you from disaster? Open an issue or PR.
 
-The goal is a tight, non-overlapping set of skills that covers the major cognitive gaps. We'd rather have 7 excellent skills than 20 mediocre ones.
+The goal is a tight, non-overlapping set of skills that covers the major cognitive gaps. I'd rather have 7 excellent skills than 20 mediocre ones.
 
 ---
 
@@ -115,4 +121,4 @@ MIT. Use it, fork it, adapt it. Just don't ship your API keys to production.
 
 ---
 
-*Built by developers who've inherited enough AI-generated codebases to know better.*
+*Built by someone who's inherited enough AI-generated codebases to know better.*
