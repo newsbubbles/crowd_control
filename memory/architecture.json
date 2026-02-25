@@ -1,0 +1,141 @@
+{
+  "summary": "Crowd Control: A skill library for managing vibe coder headspace. 7 skills addressing cognitive/process gaps: Deglaze (anti-sycophancy), Comprehend (understanding gate), Anchor (architectural coherence), Circuit (iteration breaker), Isolate (systematic debugging), Secure (security basics), Ship (production readiness). Philosophy: We're not teaching them to cook. We're stopping them from burning down the kitchen.",
+  "nodes": {
+    "project_overview": {
+      "description": "Crowd Control skill library - skills that manage the user's cognitive state during vibe coding, not the code itself",
+      "assets": ["file://./README.md", "file://./LICENSE"],
+      "data": {
+        "purpose": "Address LLM reasoning gaps for vibe-coded applications",
+        "philosophy": "Managing user headspace, not fixing code",
+        "target_audience": "Agents assisting vibe coders",
+        "status": "v1.0 complete",
+        "skill_count": 7
+      }
+    },
+    "research_findings": {
+      "description": "Synthesized research on vibe coding failure modes from multiple sources",
+      "assets": [
+        "file://./notes/planning/investigation.md",
+        "file://./notes/planning/pattern_synthesis.md"
+      ],
+      "data": {
+        "sources_analyzed": 6,
+        "root_failure_categories": 7,
+        "key_insight": "Democratization without scaffolding - power to create without wisdom to maintain"
+      }
+    },
+    "skill_deglaze": {
+      "description": "Anti-sycophancy skill - cuts through AI polish to find actual substance",
+      "assets": ["file://./skills/deglaze.md"],
+      "data": {
+        "target_failure": "Illusion of Competence",
+        "core_function": "Force critical evaluation through constraint pressure"
+      }
+    },
+    "skill_comprehend": {
+      "description": "Understanding gate - forces comprehension before proceeding",
+      "assets": ["file://./skills/comprehend.md"],
+      "data": {
+        "target_failure": "Mental Model Void",
+        "core_function": "Verify user can explain code before extending/debugging"
+      }
+    },
+    "skill_anchor": {
+      "description": "Architectural coherence - maintains design consistency across sessions",
+      "assets": ["file://./skills/anchor.md"],
+      "data": {
+        "target_failure": "Architectural Amnesia",
+        "core_function": "Fight context window amnesia with explicit anchors"
+      }
+    },
+    "skill_circuit": {
+      "description": "Iteration breaker - knows when to stop, revert, or restart",
+      "assets": ["file://./skills/circuit.md"],
+      "data": {
+        "target_failure": "Iteration Spiral",
+        "core_function": "Break the prompt-fix-break loop before spaghettification"
+      }
+    },
+    "skill_isolate": {
+      "description": "Systematic debugging - one variable at a time, evidence before conclusions",
+      "assets": ["file://./skills/isolate.md"],
+      "data": {
+        "target_failure": "Debugging Blindness",
+        "core_function": "Replace flailing with hypothesis-test-verify"
+      }
+    },
+    "skill_secure": {
+      "description": "Security basics - the checklist vibe coders don't know they need",
+      "assets": ["file://./skills/secure.md"],
+      "data": {
+        "target_failure": "Security Oblivion",
+        "core_function": "Catch API keys in frontend, localStorage tokens, UI-only auth"
+      }
+    },
+    "skill_ship": {
+      "description": "Production readiness - the gap between localhost and deployed",
+      "assets": ["file://./skills/ship.md"],
+      "data": {
+        "target_failure": "Deployment Void",
+        "core_function": "Environment config, monitoring, rollback, staging gate"
+      }
+    }
+  },
+  "edges": [
+    {
+      "nodes": ["project_overview", "research_findings"],
+      "relationship": "informed by",
+      "data": {}
+    },
+    {
+      "nodes": ["project_overview", "skill_deglaze"],
+      "relationship": "includes skill",
+      "data": {}
+    },
+    {
+      "nodes": ["project_overview", "skill_comprehend"],
+      "relationship": "includes skill",
+      "data": {}
+    },
+    {
+      "nodes": ["project_overview", "skill_anchor"],
+      "relationship": "includes skill",
+      "data": {}
+    },
+    {
+      "nodes": ["project_overview", "skill_circuit"],
+      "relationship": "includes skill",
+      "data": {}
+    },
+    {
+      "nodes": ["project_overview", "skill_isolate"],
+      "relationship": "includes skill",
+      "data": {}
+    },
+    {
+      "nodes": ["project_overview", "skill_secure"],
+      "relationship": "includes skill",
+      "data": {}
+    },
+    {
+      "nodes": ["project_overview", "skill_ship"],
+      "relationship": "includes skill",
+      "data": {}
+    },
+    {
+      "nodes": ["skill_deglaze", "skill_comprehend"],
+      "relationship": "complements",
+      "data": {"note": "Deglaze questions lead to Comprehend verification"}
+    },
+    {
+      "nodes": ["skill_circuit", "skill_isolate"],
+      "relationship": "complements",
+      "data": {"note": "Circuit breaks spiral, Isolate provides debugging discipline"}
+    },
+    {
+      "nodes": ["skill_secure", "skill_ship"],
+      "relationship": "complements",
+      "data": {"note": "Secure covers code security, Ship covers deployment security"}
+    }
+  ]
+}
